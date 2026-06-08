@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Food Munch | Menu</title>
+  <link
+    rel="stylesheet"
+    href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css"
+    integrity="sha384-JcKb8q3iqJ61gNV9KGb8thSsNjpSL0n8PARn9HuZOnIxN0hoP+VmmDGMN5t9UJ0Z"
+    crossorigin="anonymous"
+  />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="menu-list.css" />
+</head>
+<body>
+  <nav class="navbar navbar-expand-lg navbar-light bg-white fixed-top shadow-sm">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">
+        <img src="images/food-munch-logo.svg" alt="Food Munch" class="food-munch-logo" />
+      </a>
+      <a href="index.html#exploreMenuSection" class="btn custom-button btn-sm">Back to Menu</a>
+    </div>
+  </nav>
+
+  <main class="menu-list-page pt-5">
+    <div class="container py-5 mt-4">
+      <header class="menu-list-header text-center mb-5">
+        <p class="menu-list-breadcrumb mb-2">
+          <a href="index.html">Home</a> / <a href="index.html#exploreMenuSection">Explore Menu</a> /
+          <span id="breadcrumbCategory">Category</span>
+        </p>
+        <h1 class="menu-list-title" id="categoryTitle">Menu</h1>
+        <p class="menu-list-subtitle" id="categorySubtitle">All dishes in this course</p>
+      </header>
+
+      <div class="row" id="dishesContainer"></div>
+
+      <div class="text-center py-5 d-none" id="emptyState">
+        <h2 class="text-muted">Category not found</h2>
+        <a href="index.html#exploreMenuSection" class="btn custom-button mt-3">Go to Explore Menu</a>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer-section pt-4 pb-4">
+    <div class="container text-center">
+      <p class="footer-section-address mb-0">Food Munch — orderfood@foodmunch.com</p>
+    </div>
+  </footer>
+
+  <script src="menu-data.js"></script>
+  <script src="menu-list.js"></script>
+</body>
+</html>

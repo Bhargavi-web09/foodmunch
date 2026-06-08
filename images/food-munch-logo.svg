@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 70" width="200" height="70">
+  <text x="4" y="48" fill="#d0b200" font-family="Roboto,Arial,sans-serif" font-size="32" font-weight="700">Food</text>
+  <text x="92" y="48" fill="#183b56" font-family="Roboto,Arial,sans-serif" font-size="32" font-weight="700">Munch</text>
+  <ellipse cx="28" cy="14" rx="10" ry="6" fill="#d0b200" opacity="0.8"/>
+</svg>

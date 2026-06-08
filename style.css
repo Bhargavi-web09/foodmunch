@@ -1,0 +1,393 @@
+@import url("https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,300;0,400;0,500;0,700;1,400&display=swap");
+
+body {
+  font-family: "Roboto", sans-serif;
+  scroll-behavior: smooth;
+}
+
+.food-munch-logo {
+  width: 120px;
+  height: auto;
+  max-height: 70px;
+  object-fit: contain;
+}
+
+#navItem1,
+#navItem2,
+#navItem3,
+#navItem4 {
+  color: #323f4b;
+  font-family: "Roboto", sans-serif;
+}
+
+.nav-link.active {
+  font-weight: 500;
+}
+
+.banner-section-bg-container {
+  background-image: linear-gradient(rgba(0, 0, 0, 0.45), rgba(0, 0, 0, 0.45)),
+    url("images/foodmunch-banner-bg.jpg");
+  min-height: 100vh;
+  background-size: cover;
+  background-position: center;
+  padding-top: 80px;
+}
+
+.banner-heading {
+  color: white;
+  font-family: "Roboto", sans-serif;
+  font-size: 28px;
+  font-weight: 300;
+}
+
+.banner-caption {
+  color: #f5f7fa;
+  font-family: "Roboto", sans-serif;
+  font-size: 18px;
+  font-weight: 300;
+}
+
+.custom-button {
+  color: white;
+  background-color: #d0b200;
+  width: 130px;
+  height: 45px;
+  border-width: 0;
+  border-radius: 8px;
+  margin-right: 10px;
+  margin-bottom: 10px;
+  font-family: "Roboto", sans-serif;
+  transition: opacity 0.2s ease;
+}
+
+.custom-button:hover {
+  opacity: 0.9;
+  color: white;
+}
+
+.custom-outline-button {
+  color: #d0b200;
+  background-color: transparent;
+  width: 130px;
+  height: 45px;
+  border-style: solid;
+  border-width: 1px;
+  border-color: #d0b200;
+  border-radius: 8px;
+  margin-bottom: 10px;
+  font-family: "Roboto", sans-serif;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.custom-outline-button:hover {
+  background-color: #d0b200;
+  color: white;
+}
+
+.wcu-section {
+  background-color: #f9fbfe;
+}
+
+.wcu-section-heading {
+  color: #183b56;
+  font-family: "Roboto", sans-serif;
+  font-size: 24px;
+  font-weight: 700;
+}
+
+.wcu-section-description {
+  color: #5a7184;
+  font-family: "Roboto", sans-serif;
+  font-size: 16px;
+}
+
+.wcu-card {
+  text-align: center;
+  background-color: white;
+  border-style: solid;
+  border-width: 1px;
+  border-color: #e5eaf4;
+  border-radius: 16px;
+  height: 100%;
+}
+
+.wcu-card-image {
+  width: 87px;
+  height: 90px;
+}
+
+.wcu-card-title {
+  color: #323f4b;
+  font-family: "Roboto", sans-serif;
+  font-size: 22px;
+  font-weight: 500;
+}
+
+.wcu-card-description {
+  color: #7b8794;
+  font-family: "Roboto", sans-serif;
+  font-size: 16px;
+}
+
+.offers {
+  color: #323f4b;
+  font-style: italic;
+  font-weight: 600;
+}
+
+.explore-menu-section {
+  background-color: white;
+}
+
+.menu-section-heading {
+  color: #183b56;
+  font-family: "Roboto", sans-serif;
+  font-size: 24px;
+  font-weight: 700;
+  margin-bottom: 24px;
+}
+
+.explore-menu-section .row > [class*="col-"] {
+  display: flex;
+  margin-bottom: 24px;
+}
+
+.menu-item-card {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  height: 100%;
+  min-height: 340px;
+  border-radius: 16px;
+  background-color: #ffffff;
+}
+
+.menu-item-image-wrap {
+  width: 100%;
+  height: 200px;
+  overflow: hidden;
+  border-radius: 16px;
+  flex-shrink: 0;
+}
+
+.menu-item-image {
+  display: block;
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 16px;
+}
+
+.menu-card-title {
+  color: #323f4b;
+  font-family: "Roboto", sans-serif;
+  font-size: 18px;
+  font-weight: 500;
+  margin-top: 20px;
+  margin-bottom: 12px;
+  min-height: 52px;
+  line-height: 1.3;
+  flex-grow: 1;
+}
+
+.menu-item-link {
+  color: #d0b200;
+  font-family: "Roboto", sans-serif;
+  font-size: 14px;
+  font-weight: 500;
+  text-decoration: none;
+  margin-top: auto;
+}
+
+.menu-item-link:hover {
+  color: #b89a00;
+  text-decoration: none;
+}
+
+.arrow-icon {
+  font-size: 18px;
+  vertical-align: middle;
+}
+
+@media screen and (min-width: 992px) {
+  .menu-item-card {
+    min-height: 360px;
+  }
+
+  .menu-item-image-wrap,
+  .menu-item-image {
+    height: 220px;
+  }
+}
+
+.healthy-food-section {
+  background-color: #f9fbfe;
+}
+
+.healthy-food-section-img {
+  width: 100%;
+  max-width: 270px;
+}
+
+.healthy-food-section-heading {
+  color: #183b56;
+  font-family: "Roboto", sans-serif;
+  font-size: 24px;
+  font-weight: 700;
+}
+
+.healthy-food-section-description {
+  color: #5a7184;
+  font-family: "Roboto", sans-serif;
+  font-size: 16px;
+}
+
+.delivery-and-payment-section {
+  background-color: white;
+}
+
+.delivery-and-payment-section-img {
+  width: 100%;
+  max-width: 270px;
+}
+
+.delivery-and-payment-section-heading {
+  color: #183b56;
+  font-family: "Roboto", sans-serif;
+  font-size: 24px;
+  font-weight: 700;
+}
+
+.delivery-and-payment-section-description {
+  color: #5a7184;
+  font-family: "Roboto", sans-serif;
+  font-size: 16px;
+}
+
+.payment-card-img {
+  width: 50px;
+  height: 50px;
+  margin-right: 16px;
+  margin-bottom: 10px;
+}
+
+.thanking-customers-section {
+  background-color: #d0b2001a;
+}
+
+.thanking-customers-section-heading {
+  color: #183b56;
+  font-family: "Roboto", sans-serif;
+  font-size: 24px;
+  font-weight: 700;
+}
+
+.thanking-customers-section-description {
+  color: #5a7184;
+  font-family: "Roboto", sans-serif;
+  font-size: 16px;
+}
+
+.thanking-customers-section-img {
+  width: 100%;
+  max-width: 270px;
+  margin-bottom: 20px;
+}
+
+.thanking-customers-section-modal-title {
+  color: #183b56;
+  font-weight: 700;
+}
+
+.follow-us-section {
+  background-color: white;
+}
+
+.follow-us-section-heading {
+  text-align: center;
+  color: #183b56;
+  font-family: "Roboto", sans-serif;
+  font-size: 24px;
+  font-weight: 700;
+}
+
+.follow-us-icon-container {
+  background-color: #faf7e8;
+  width: 80px;
+  height: 80px;
+  border-radius: 40px;
+  margin: 15px;
+  padding-top: 22px;
+  padding-bottom: 14px;
+  padding-right: 16px;
+  padding-left: 22px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  transition: transform 0.2s ease;
+}
+
+.follow-us-icon-container:hover {
+  transform: scale(1.05);
+  text-decoration: none;
+}
+
+.icon {
+  color: #d0b200;
+  font-size: 35px;
+}
+
+.footer-section {
+  background-color: #0d2436;
+}
+
+.footer-section-mail-id {
+  color: #959ead;
+  font-family: "Roboto", sans-serif;
+  font-weight: bold;
+  font-size: 16px;
+  margin-top: 20px;
+}
+
+.footer-section-address {
+  color: #959ead;
+  font-family: "Roboto", sans-serif;
+  font-size: 14px;
+}
+
+/* Tablet */
+@media screen and (min-width: 768px) {
+  .banner-heading {
+    font-size: 38px;
+  }
+
+  .banner-caption {
+    font-size: 22px;
+  }
+
+  .wcu-section-heading,
+  .menu-section-heading,
+  .healthy-food-section-heading,
+  .delivery-and-payment-section-heading,
+  .thanking-customers-section-heading,
+  .follow-us-section-heading {
+    font-size: 28px;
+  }
+
+  .payment-card-img {
+    margin-right: 28px;
+  }
+}
+
+/* Desktop */
+@media screen and (min-width: 992px) {
+  .banner-heading {
+    font-size: 45px;
+  }
+
+  .banner-caption {
+    font-size: 24px;
+  }
+}

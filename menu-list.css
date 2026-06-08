@@ -1,0 +1,92 @@
+.menu-list-page {
+  background-color: #f9fbfe;
+  min-height: 100vh;
+}
+
+.menu-list-header {
+  padding-top: 20px;
+}
+
+.menu-list-breadcrumb {
+  color: #5a7184;
+  font-size: 14px;
+}
+
+.menu-list-breadcrumb a {
+  color: #d0b200;
+  text-decoration: none;
+}
+
+.menu-list-breadcrumb a:hover {
+  text-decoration: underline;
+}
+
+.menu-list-title {
+  color: #183b56;
+  font-size: 32px;
+  font-weight: 700;
+}
+
+.menu-list-subtitle {
+  color: #5a7184;
+  font-size: 16px;
+}
+
+.dish-card {
+  background: #ffffff;
+  border: 1px solid #e5eaf4;
+  border-radius: 16px;
+  overflow: hidden;
+  height: 100%;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.dish-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+}
+
+.dish-card-image-wrap {
+  width: 100%;
+  height: 220px;
+  overflow: hidden;
+  background-color: #e5eaf4;
+}
+
+.dish-card-image {
+  display: block;
+  width: 100%;
+  height: 220px;
+  max-width: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+.dish-card-body {
+  padding: 16px;
+}
+
+.dish-card-name {
+  color: #323f4b;
+  font-size: 18px;
+  font-weight: 600;
+  margin: 0;
+}
+
+@media screen and (max-width: 575px) {
+  .menu-list-title {
+    font-size: 26px;
+  }
+
+  .dish-card-image-wrap,
+  .dish-card-image {
+    height: 190px;
+  }
+}
+
+@media screen and (min-width: 992px) {
+  .dish-card-image-wrap,
+  .dish-card-image {
+    height: 240px;
+  }
+}
